@@ -22,5 +22,5 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "biblioApp"
+rootProject.name = "biblioteca-mvp-android"
 include(":app")

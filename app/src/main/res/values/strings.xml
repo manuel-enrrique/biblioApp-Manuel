@@ -1,3 +1,104 @@
-<resources>
-    <string name="app_name">biblioApp</string>
+﻿<resources>
+    <string name="app_name">BiblioApp</string>
+
+    <string name="login_title">BiblioApp</string>
+    <string name="login_subtitle">Bienvenido de nuevo. Inicia sesión para explorar la biblioteca.</string>
+    <string name="login_email">Correo electrónico</string>
+    <string name="login_password">Contraseña</string>
+    <string name="login_submit">Iniciar sesión</string>
+    <string name="login_no_account">¿No tienes cuenta? Crear cuenta</string>
+    <string name="login_contact">Contacto</string>
+
+    <string name="register_title">Crear cuenta</string>
+    <string name="register_subtitle">Completa tus datos para registrarte.</string>
+    <string name="register_name">Nombre completo</string>
+    <string name="register_email">Correo electrónico</string>
+    <string name="register_password">Contraseña</string>
+    <string name="register_confirm_password">Confirmar contraseña</string>
+    <string name="register_submit">Registrarse</string>
+    <string name="register_have_account">¿Ya tienes cuenta? Inicia sesión</string>
+
+    <string name="admin_title">Administración</string>
+    <string name="admin_search">Buscar por título, autor, categoría o ISBN</string>
+    <string name="admin_add_book">Agregar libro</string>
+    <string name="admin_edit_book">Editar libro</string>
+    <string name="admin_new_book">Nuevo libro</string>
+    <string name="admin_empty">No hay libros en el catálogo.</string>
+    <string name="admin_book_title">Título</string>
+    <string name="admin_book_author">Autor</string>
+    <string name="admin_book_category">Categoría</string>
+    <string name="admin_book_isbn">ISBN</string>
+    <string name="admin_book_synopsis">Sinopsis</string>
+    <string name="admin_book_available">Copias disponibles</string>
+    <string name="admin_book_total">Copias totales</string>
+    <string name="admin_save">Guardar</string>
+    <string name="admin_cancel">Cancelar</string>
+    <string name="admin_delete">Eliminar</string>
+    <string name="admin_edit">Editar</string>
+    <string name="admin_delete_title">Eliminar libro</string>
+    <string name="admin_delete_message">¿Seguro que deseas eliminar \"%1$s\"?</string>
+    <string name="admin_available_format">Disponibles: %1$d/%2$d</string>
+    <string name="admin_close">Cerrar</string>
+
+    <string name="admin_panel_title">Panel Bibliotecario</string>
+    <string name="admin_help_description">Ayuda</string>
+    <string name="admin_help_title">Panel Bibliotecario</string>
+    <string name="admin_help_message">Desde este panel puedes gestionar el catálogo, revisar los movimientos recientes y registrar devoluciones. Usa el escáner para localizar un libro por su ISBN o código QR.</string>
+    <string name="admin_notifications_description">Notificaciones</string>
+    <string name="admin_notifications_title">Notificaciones</string>
+    <string name="admin_notifications_message">Tienes 3 avisos pendientes de revisar.</string>
+    <string name="admin_greeting">Hola, %1$s</string>
+    <string name="admin_role_format">Rol: %1$s</string>
+    <string name="admin_branch">Sucursal Central</string>
+    <string name="admin_gps_active">Ubicación activa</string>
+    <string name="admin_gps_inactive">Ubicación no disponible</string>
+    <string name="admin_gps_check">Verificar ubicación</string>
+    <string name="admin_summary_title">Resumen</string>
+    <string name="admin_summary_loans">Préstamos activos</string>
+    <string name="admin_summary_due_today">Vencen hoy</string>
+    <string name="admin_summary_reservations">Reservas</string>
+    <string name="admin_actions_title">Acciones rápidas</string>
+    <string name="admin_action_scan">Escanear ISBN</string>
+    <string name="admin_action_scan_subtitle">Busca un libro al instante</string>
+    <string name="admin_action_add">Agregar libro</string>
+    <string name="admin_action_add_subtitle">Registra un nuevo título</string>
+    <string name="admin_action_loans">Préstamos y devoluciones</string>
+    <string name="admin_action_loans_subtitle">Revisa y marca devoluciones</string>
+    <string name="admin_action_readers">Lectores y roles</string>
+    <string name="admin_coming_soon">Próximamente</string>
+    <string name="admin_recent_title">Movimientos recientes</string>
+    <string name="admin_no_movements">No hay movimientos recientes.</string>
+    <string name="admin_mark_returned">Marcar devuelto</string>
+    <string name="admin_view_detail">Ver detalle</string>
+    <string name="admin_inventory_title">Inventario del catálogo</string>
+    <string name="admin_scan_not_found_title">Sin coincidencias</string>
+    <string name="admin_scan_not_found_message">No se encontró ningún libro con el código \"%1$s\".</string>
+
+    <string name="action_back">Volver</string>
+    <string name="action_retry">Reintentar</string>
+
+    <string name="contact_channels_hint">También puedes contactarnos directamente:</string>
+    <string name="contact_send_email">Correo</string>
+    <string name="contact_call">Llamar</string>
+    <string name="contact_whatsapp">WhatsApp</string>
+    <string name="contact_no_app">No hay una aplicación disponible para esta acción.</string>
+    <string name="contact_email_address">lector@biblio.app</string>
+    <string name="contact_phone_number">+529610000000</string>
+
+    <string name="state_loading">Cargando…</string>
+    <string name="state_error_generic">No se pudieron cargar los datos. Revisa tu conexión e inténtalo de nuevo.</string>
+    <string name="state_empty_catalog">El catálogo está vacío.</string>
+    <string name="state_empty_search">No se encontraron libros para \"%1$s\".</string>
+    <string name="state_empty_loans">No tienes préstamos ni reservas.</string>
+    <string name="state_empty_history">Aún no tienes préstamos devueltos.</string>
+    <string name="state_empty_book">No se encontró el libro solicitado.</string>
+
+    <string name="notification_channel_name">Avisos BiblioApp</string>
+    <string name="notification_channel_description">Recordatorios de devolución y avisos de la biblioteca</string>
+    <string name="notification_due_soon_title">Devolución próxima</string>
+    <string name="notification_due_soon_body">«%1$s» vence el %2$s. Tienes 2 días para devolverlo.</string>
+    <string name="notification_due_today_title">Vence hoy</string>
+    <string name="notification_due_today_body">«%1$s» debe devolverse hoy.</string>
+    <string name="notification_default_title">BiblioApp</string>
+    <string name="notification_default_body">Tienes una actualización de la biblioteca.</string>
 </resources>
